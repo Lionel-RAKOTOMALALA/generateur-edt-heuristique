@@ -132,7 +132,7 @@ export default function ControlPanel({
           {/* ── Vitesse ── */}
           <div>
             <div className="flex justify-between text-xs text-gray-500 mb-1">
-              <span>Vitesse d'animation</span>
+              <span>Vitesse d&apos;animation</span>
               <span className="font-medium">{speed} ms/étape</span>
             </div>
             <input

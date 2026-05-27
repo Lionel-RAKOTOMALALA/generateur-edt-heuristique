@@ -1,6 +1,6 @@
 'use client';
 
-import { SolveStep, DAYS, HOURS, GROUPS, PROFESSORS, ROOMS, slotToTime } from '@/lib/minConflicts';
+import { SolveStep, DAYS, HOURS, GROUPS, PROFESSORS, ROOMS } from '@/lib/minConflicts';
 
 // Tailwind classes par groupe (doit être statique pour que Tailwind les inclue)
 const GROUP_STYLE: Record<string, { bg: string; border: string; text: string; badge: string }> = {

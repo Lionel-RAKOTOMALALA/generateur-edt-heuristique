@@ -260,8 +260,6 @@ export function solveMinConflicts(maxIterations = 500): SolveStep[] {
     const pickedId    = conflictedIds[randInt(conflictedIds.length)];
     const pickedEvent = events.find(e => e.id === pickedId)!;
     const group       = GROUPS.find(g => g.id === pickedEvent.groupId)!;
-    const prof        = PROFESSORS.find(p => p.id === pickedEvent.professorId)!;
-
     // Recherche de la meilleure affectation
     const newAssignment = findBestAssignment(pickedEvent, events);
     pickedEvent.assignment = newAssignment;

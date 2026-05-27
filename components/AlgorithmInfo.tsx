@@ -9,7 +9,7 @@ export default function AlgorithmInfo() {
 
       {/* Pseudocode */}
       <div className="bg-slate-900 rounded-xl p-3 text-green-400 font-mono text-[10px] leading-relaxed mb-3">
-        <div className="text-slate-500 mb-1">// Pseudocode Min-Conflits</div>
+        <div className="text-slate-500 mb-1">{'// Pseudocode Min-Conflits'}</div>
         <div><span className="text-yellow-400">fonction</span> minConflicts(CSP, maxIter):</div>
         <div className="pl-3">current ← assignation_aléatoire()</div>
         <div className="pl-3"><span className="text-yellow-400">pour</span> i = 1 à maxIter:</div>
